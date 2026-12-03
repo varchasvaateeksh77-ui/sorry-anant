@@ -1,5 +1,5 @@
 # Sorry Anant
 
-Standalone static site. No build step or environment variables are required.
+The Night Garden is a static site. Import the `main` branch into Netlify with no build command and `.` as the publish directory. The 3D backdrop has a Canvas fallback; no environment variables are required.
 
-For Netlify, import this repository and use the repository root as the publish directory. For a manual deploy, upload the repository files with index.html at the root. 
+Start at `index.html`. The last screen opens WhatsApp on an explicit tap; the site does not send any messages.
